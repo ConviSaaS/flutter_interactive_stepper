@@ -1,0 +1,26 @@
+{
+  "name": "interactive_stepper_example",
+  "version": "1.0.0",
+  "description": "Example app demonstrating the interactive_stepper Flutter package",
+  "main": "index.js",
+  "directories": {
+    "lib": "lib"
+  },
+  "scripts": {
+    "demo": "flutter run -d web-server --web-port=3000"
+  },
+  "author": "ConviSaas Inc <info@convisaas.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git@github.com:ConviSaaS/flutter_interactive_stepper.git"
+  },
+  "keywords": [
+    "flutter",
+    "dart",
+    "stepper",
+    "interactive",
+    "ui",
+    "widget"
+  ]
+}

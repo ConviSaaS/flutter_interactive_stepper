@@ -1,0 +1,20 @@
+name: interactive_stepper
+description: A beautiful and customizable interactive stepper widget for Flutter applications with smooth animations and modern design.
+version: 1.0.0
+homepage: https://github.com/ConviSaaS/flutter_interactive_stepper
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  # No assets needed for this package 
